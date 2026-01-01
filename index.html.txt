@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Matthews Mobile IV | Hydration, Recovery, and Wellness</title>
+  <meta name="description" content="Mobile IV hydration in Phoenix & West Valley. Call or text 602-670-5866 to schedule." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1b33;
+      --text:#eaf0ff;
+      --muted:#a8b4d6;
+      --accent:#5de1ff;
+      --accent2:#8b5dff;
+      --border:rgba(255,255,255,.10);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 20% 10%, rgba(93,225,255,.18), transparent 60%),
+                  radial-gradient(900px 500px at 80% 20%, rgba(139,93,255,.18), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:1100px; margin:0 auto; padding:28px 18px 64px;}
+    .topbar{
+      display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
+      padding:10px 0 22px;
+    }
+    .brand{display:flex; flex-direction:column}
+    .brand strong{font-size:18px; letter-spacing:.2px}
+    .brand span{color:var(--muted); font-size:13px}
+    .pillrow{display:flex; gap:10px; flex-wrap:wrap}
+    .pill{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      padding:10px 12px;
+      border-radius:999px;
+      text-decoration:none;
+      font-weight:600;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+    }
+    .pill:hover{border-color:rgba(255,255,255,.25)}
+    header{
+      border:1px solid var(--border);
+      background: linear-gradient(135deg, rgba(93,225,255,.12), rgba(139,93,255,.10));
+      border-radius:22px;
+      padding:26px 18px;
+    }
+    .hero{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 860px){ .hero{grid-template-columns:1fr;} }
+
+    h1{margin:0 0 10px; font-size:34px; line-height:1.1}
+    .sub{margin:0 0 14px; color:var(--muted); font-size:15px}
+    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+    .btn{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.06);
+      padding:12px 14px;
+      border-radius:14px;
+      text-decoration:none;
+      font-weight:800;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(93,225,255,.20), rgba(139,93,255,.20));
+      border-color: rgba(255,255,255,.22);
+    }
+    .btn:hover{transform: translateY(-1px); transition: .15s ease}
+    .card{
+      border:1px solid var(--border);
+      background: rgba(10,18,36,.55);
+      border-radius:18px;
+      padding:16px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+      margin-top:16px;
+    }
+    @media (max-width: 900px){ .grid{grid-template-columns:1fr;} }
+
+    .kicker{font-weight:800; letter-spacing:.2px; margin:0 0 6px}
+    .muted{color:var(--muted); margin:0}
+    .list{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    .sectionTitle{
+      margin:26px 0 10px;
+      font-size:18px;
+      letter-spacing:.2px;
+    }
+    footer{
+      margin-top:30px;
+      color:var(--muted);
+      font-size:13px;
+      display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      border:1px solid var(--border);
+      padding:8px 10px; border-radius:999px;
+      background: rgba(255,255,255,.04);
+    }
+    .tiny{font-size:12px}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <strong>Matthews Mobile IV</strong>
+        <span>Hydration, Recovery, and Wellness</span>
+      </div>
+
+      <div class="pillrow">
+        <a class="pill" href="tel:+16026705866">📞 Call/Text: (602) 670-5866</a>
+        <a class="pill" href="mailto:mtkcowboy@gmail.com">✉️ Email: mtkcowboy@gmail.com</a>
+      </div>
+    </div>
+
+    <header>
+      <div class="hero">
+        <div>
+          <h1>Mobile IV hydration brought to you — fast, convenient, and professional.</h1>
+          <p class="sub">
+            Serving <strong>Phoenix</strong> and the <strong>West Valley</strong>. Perfect for hydration support, recovery, and wellness needs.
+          </p>
+
+          <div class="ctaRow">
+            <a class="btn primary" href="tel:+16026705866">📞 Call/Text to Schedule</a>
+            <a class="btn" href="mailto:mtkcowboy@gmail.com?subject=Mobile%20IV%20Appointment%20Request&body=Hi%20Matthews%20Mobile%20IV%2C%0A%0AI%27d%20like%20to%20schedule%20a%20mobile%20IV%20appointment.%0A%0AName%3A%0ACity%3A%0APreferred%20Date%2FTime%3A%0AReason%20%28optional%29%3A%0A%0AThanks!">
+              ✉️ Request by Email
+            </a>
+          </div>
+
+          <div class="sectionTitle">Why choose me</div>
+          <div class="grid">
+            <div class="card">
+              <p class="kicker">✅ Convenience</p>
+              <p class="muted">Mobile service — we come to you in Phoenix and the West Valley.</p>
+            </div>
+            <div class="card">
+              <p class="kicker">✅ Personalized care</p>
+              <p class="muted">Focused on hydration, recovery, and wellness goals.</p>
+            </div>
+            <div class="card">
+              <p class="kicker">✅ Simple scheduling</p>
+              <p class="muted">Appointments needed — call/text or email to book.</p>
+            </div>
+          </div>
+
+          <div class="sectionTitle">Service area</div>
+          <div class="card">
+            <p class="muted"><strong>Phoenix</strong> • <strong>West Valley</strong> (and nearby areas)</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="kicker">Quick contact</p>
+          <p class="muted">Tap to call/text or email:</p>
+          <ul class="list">
+            <li><a href="tel:+16026705866">(602) 670-5866</a></li>
+            <li><a href="mailto:mtkcowboy@gmail.com">mtkcowboy@gmail.com</a></li>
+          </ul>
+
+          <div class="sectionTitle">Hours</div>
+          <p class="muted">By appointment.</p>
+
+          <div class="sectionTitle">Add a QR code (optional)</div>
+          <p class="muted tiny">
+            If you want, I’ll add a QR code section on this page that opens your call/text info. (Free.)
+          </p>
+
+          <div class="sectionTitle">Disclaimer</div>
+          <p class="muted tiny">
+            This website is for general information only and is not medical advice. In an emergency, call 911.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <footer>
+      <span class="badge">📍 Phoenix & West Valley</span>
+      <span class="tiny">© <span id="year"></span> Matthews Mobile IV</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
